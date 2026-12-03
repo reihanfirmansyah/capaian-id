@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-main: #131517;
+    --bg-panel: #1C1F23;
+    --text-main: #FFFFFF;
+    --text-muted: #8A92A6;
+    --border-color: #2D323B;
+    --accent-blue: #3B82F6;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Layout Wrapper */
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar Kiri */
+.sidebar {
+    width: 80px;
+    background-color: var(--bg-main);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+    gap: 25px;
+}
+.sidebar-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-muted);
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+.sidebar-icon:hover, .sidebar-icon.active {
+    background-color: rgba(59, 130, 246, 0.1);
+    color: var(--accent-blue);
+}
+
+/* Main Content & Panel */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+.crm-panel {
+    background-color: var(--bg-panel);
+    border-radius: 16px;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+}
+
+/* Tabel Dark Mode tanpa Border Vertikal */
+.table {
+    color: var(--text-main) !important;
+    margin-top: 20px;
+}
+.table th {
+    background-color: transparent !important;
+    color: var(--text-muted) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    border-top: none !important;
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 15px;
+}
+.table td {
+    background-color: transparent !important;
+    color: var(--text-main) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    vertical-align: middle;
+    padding: 15px 10px;
+    border-top: none !important;
+}
+.table-hover tbody tr:hover td {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+}
+
+/* Badge Divisi Warna-Warni */
+.badge-divisi {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+.badge-manager { background-color: rgba(59, 130, 246, 0.15); color: #60A5FA; } 
+.badge-frontliner { background-color: rgba(16, 185, 129, 0.15); color: #34D399; } 
+.badge-produksi { background-color: rgba(245, 158, 11, 0.15); color: #FBBF24; } 
+.badge-driver { background-color: rgba(139, 92, 246, 0.15); color: #A78BFA; } 
+.badge-sales { background-color: rgba(236, 72, 153, 0.15); color: #F472B6; } 
+.badge-spv { background-color: rgba(239, 68, 68, 0.15); color: #F87171; } 
+
+/* Form Inputs & Buttons */
+.form-control, .form-select {
+    background-color: var(--bg-main) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-main) !important;
+    border-radius: 10px;
+    padding: 12px 15px;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--accent-blue) !important;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.2) !important;
+}
+.form-label { color: var(--text-muted); font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+.btn-primary { background-color: var(--accent-blue) !important; border: none !important; border-radius: 10px; padding: 10px 20px; font-weight: 600; }
+.btn-outline-secondary { border: 1px solid var(--border-color) !important; color: var(--text-main) !important; border-radius: 10px; }
+.btn-outline-secondary:hover { background-color: var(--border-color) !important; }
